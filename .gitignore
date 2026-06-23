@@ -1,0 +1,30 @@
+# Virtual Environment
+.venv/
+env/
+venv/
+
+# Python Cache Files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Database Files
+*.db
+jarvis.db
+
+# Environment Variables
+.env
+
+# Screenshots & Images
+screenshot.png
+
+# VS Code Settings
+.vscode/
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
